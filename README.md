@@ -77,3 +77,9 @@ Inputs for `predict.py` are, in order: RI Na Mg Al Si K Ca Ba Fe. It prints the 
 ## Limitations
 
 Only 201 samples, 9 for tableware and 17 for car window. Scores vary between folds. The dataset is from the 1980s, so modern glass may differ. Predicted probabilities are vote shares and are not calibrated.
+## Credits and data
+
+- Dataset: Glass Identification, B. German (1987), UCI Machine Learning Repository, https://doi.org/10.24432/C5WW2P (https://archive.ics.uci.edu/dataset/42/glass+identification). Original data from the USA Forensic Science Service.
+- Built as a learning project, with help from an AI assistant for code and explanations.
+
+For learning only. This is not a forensic tool, and its results are not evidence.

@@ -1,3 +1,5 @@
+import warnings
+warnings.filterwarnings("ignore", message="Unknown solver options")
 import argparse
 import numpy as np
 import matplotlib
